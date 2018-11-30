@@ -3,3 +3,7 @@
 
 **Q2. Why have you used GitHub (or GitHub pages) to host your website?**  
 **A2.** Earlier, I had hosted my website on my personal server but now as I am open sourcing it, it made sense to me to host it on GitHub itself as it is way easier to manage the site like this. Moreover, GitHub is totally free and now supports `https`, what more do I need :)
+
+**Q3. I would like to donate, how do I do it?**  
+**A3.** That's great, thanks for being generous. You can do it here: http://capsulelink.com/Bk1E7iAA7
+
